@@ -1,0 +1,6 @@
+{
+  "name": "ตังค์ฉัน - จัดการรายรับรายจ่าย",
+  "description": "แอปบันทึกรายรับรายจ่ายสำหรับนักเรียน เรียบง่าย แยกหมวดหมู่ชัดเจน ตรวจสอบความถูกต้องของยอดเงิน และทำงานทั้งหมดในเบราว์เซอร์",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
